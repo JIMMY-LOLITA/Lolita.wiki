@@ -10,7 +10,8 @@
 ## 系统功能概述
 消息传输，桌面广播，举手，远程控制，图像视频，远程桌面视频录制，进程管理，后台管理（暂定）
 
-
+## 产品环境介绍图
+![产品环境介绍图](http://a2.qpic.cn/psb?/V12GrofO3yFK4E/ZwN2JbgZq8PdI9qL0nTEb0gOm5CWnA2P6OSIdJM6KuY!/b/dAABAAAAAAAA&bo=KgI7AQAAAAADBzA!&rf=viewer_4)
 
 
 
