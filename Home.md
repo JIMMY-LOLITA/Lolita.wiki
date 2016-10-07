@@ -6,7 +6,7 @@
 ## 小组成员
 罗兴莲 https://github.com/luoxinglian
 
-李雁婷 https://github.com/IZTrinity
+李雁婷 https://github.com/Trrinity
 
 谭雅婷 https://github.com/Tanyt
 
