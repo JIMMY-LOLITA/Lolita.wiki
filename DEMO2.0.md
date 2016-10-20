@@ -6,7 +6,7 @@
 * 把文件传输加入主面板（可以选择文件传输但还没连通服务器端和客户端）
 
 
-
+[演示视频DEMO2](http://www.tudou.com/programs/view/d8g6PmCDUaw/)
 * 优化图形界面
 ![](http://img0.ph.126.net/5pOAoYnuMZMkKMJ_8bnZGw==/6631547152771503849.jpg)
 * 信息传输：
