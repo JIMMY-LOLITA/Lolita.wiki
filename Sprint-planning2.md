@@ -18,7 +18,7 @@ Sprint planning2
 李雁婷
 </td>
 <td>
-1. 完成story1和story2
+1. 完成story1和story2<br>
 2. 实现服务器端与客户端间的通信
 </td>
 <td>
