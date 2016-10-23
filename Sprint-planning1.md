@@ -9,7 +9,7 @@ Sprint planning1
 
 <tr>
 <td>李雁婷 </td>
-<td>了解Scrum和Github，安装并研究如何使用Github，着手收集关于远程监控的资料 </td>
+<td>了解Scrum和Github，安装并研究如何使用Github，收集关于桌面远程监控系统的资料 </td>
 <td>第2周 </td>
 </tr>
 
