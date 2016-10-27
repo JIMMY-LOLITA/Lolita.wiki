@@ -3,7 +3,9 @@
 
     实现屏幕监控功能 （有小小错误还没加入主面板）
     把文件传输加入主面板（服务器可以发送文件到客户端但只能发送特定的文件，暂时不能用文件选择器）
-[演示视频DEMO3](http://www.tudou.com/programs/view/COOQWPdRR4M/)
+[DEMO3演示视频土豆链接](http://www.tudou.com/programs/view/COOQWPdRR4M/)
+<br>
+[DEMO3演示视频百度云链接](http://pan.baidu.com/s/1mhEJuOS)
 
 * 文件传输：
 ![](http://img0.ph.126.net/IcfPTYNp7yM9qdzJv_55GQ==/6631652705887911612.png)
