@@ -20,4 +20,4 @@
 
 谭雅婷：继续改善wiki，研究视频录制，上传DEMO视频到wiki
 
-李雁婷：继续改善wiki,完成story4,和story5
+李雁婷：继续改善wiki,完成story4,和story5，story3中将文件选择器加入主界面
