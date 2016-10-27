@@ -30,7 +30,7 @@ Sprint planning3
 谭雅婷
 </td>
 <td>
-完成story6，编写文档 ，改进product backlog
+编写文档 ，改进product backlog
 </td>
 <td>
 第6-8周
