@@ -2,7 +2,7 @@
 
 罗兴莲：story2加入到了主界面，基本完成story4
 
-谭雅婷：基本完成了story6，编写了product backlog
+谭雅婷：编写文档
 
 李雁婷：尚未完成story5
 
@@ -23,7 +23,7 @@ code部分没有交流，要下载partner的代码，修改后，再提交回去
 
 罗兴莲：重做wiki，交流代码，实现客户端和服务器端的连接后上传文件
 
-谭雅婷：重做wiki，交流代码，修改图形，改进product backlog。完善story6
+谭雅婷：重做wiki，交流代码，修改图形，改进product backlog
 
 李雁婷：重做wiki，交流代码，先实现查看屏幕,后实现控制屏幕
 
