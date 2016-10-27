@@ -42,11 +42,4 @@ Product backlog
 <td> 可以查看与本机连接成功的另一端的屏幕 </td>
 <td> 4 </td>
 </tr>
-
-<tr>
-<td> story6 </td>
-<td>退出功能 </td>
-<td> 用户可退出远程监控系统 </td>
-<td> 5 </td>
-</tr>
 </table>
