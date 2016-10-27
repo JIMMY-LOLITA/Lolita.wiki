@@ -1,3 +1,5 @@
+[Scrum meeting2](https://pan.baidu.com/s/1geXkwBx)
+
 ## 上周的工作总结：
 
 罗兴莲：安装Github客户端失败，尝试多遍，安装失败。在网页注册了自己的账号，还没有学会如何上传代码文件
