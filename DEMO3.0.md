@@ -7,7 +7,8 @@
 
 * 文件传输：
 ![](http://img0.ph.126.net/IcfPTYNp7yM9qdzJv_55GQ==/6631652705887911612.png)
-![](http://img1.ph.126.net/QZDFCQVtqe6aCzj2hj7C0A==/6631659302957678239.png
+
+![](http://img1.ph.126.net/QZDFCQVtqe6aCzj2hj7C0A==/6631659302957678239.png)
 * 截图：
 ![](http://img2.ph.126.net/98oC_eoo04z8bRFliRaaRQ==/6631930882326540563.jpg)
 * 远程监控：
