@@ -7,6 +7,7 @@
 罗兴莲  Scrum Master
 
 李雁婷  Developer
+https://github.com/Trrinity
 
 谭雅婷  Product Owner
 
