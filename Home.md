@@ -5,12 +5,13 @@
 
 ## 小组成员 角色
 罗兴莲  Scrum Master
+https://github.com/luoxinglian
 
 李雁婷  Developer
 https://github.com/Trrinity
 
 谭雅婷  Product Owner
-
+https://github.com/Tanyt
 
 ## 系统功能概述
 远程监控，传输文件，截取屏幕，显示时间，发送消息
